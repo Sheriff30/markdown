@@ -1,0 +1,66 @@
+{
+  "markdown": "Markdown",
+  "preview": "Preview",
+  "name": "Document Name",
+  "save": "Save Changes",
+  "unsaved": "Not saved yet",
+  "words_one": "one word",
+  "words_other": "{{count}} words",
+  "divide": "Move the line between the two",
+  "showText": "Show the Markdown too",
+  "hideText": "Show only the page",
+  "drop": "Drop a file here to open it",
+  "empty": "No documents yet",
+  "retry": "Try again",
+  "drawer": {
+    "title": "My documents",
+    "new": "+ New Document",
+    "import": "Open a file",
+    "open": "Open the documents",
+    "close": "Close the documents",
+    "light": "Light theme"
+  },
+  "more": {
+    "open": "More",
+    "share": "Share it",
+    "history": "Earlier versions",
+    "markdown": "Download as Markdown",
+    "html": "Download as a web page",
+    "print": "Print, or save as PDF"
+  },
+  "delete": {
+    "open": "Delete this document",
+    "title": "Delete this document?",
+    "text": "Are you sure you want to delete the ‘{{name}}’ document and its contents? This action cannot be reversed.",
+    "confirm": "Confirm & Delete"
+  },
+  "share": {
+    "title": "Share it",
+    "text": "Whoever has the link can read the last version you saved. Nobody can change it.",
+    "on": "Anyone with the link can read it",
+    "address": "The link",
+    "copy": "Copy",
+    "copied": "Link copied."
+  },
+  "history": {
+    "title": "Earlier versions",
+    "text": "Every save is kept, up to fifty.",
+    "legend": "What has changed since then: + was added, − was taken out.",
+    "same": "Nothing has changed since then.",
+    "changes": "The changes",
+    "added": "Added: ",
+    "removed": "Taken out: ",
+    "restore": "Go back to this version"
+  },
+  "shared": {
+    "yours": "Write your own",
+    "saved": "saved {{date}}"
+  },
+  "problems": {
+    "changed": "This document was saved somewhere else meanwhile. Copy what you need, then reload the page.",
+    "gone": "This document isn’t there any more.",
+    "full": "You have 200 documents. Delete one to make room.",
+    "failed": "That didn’t go through. What you wrote is safe in this browser.",
+    "file": "That file can’t be opened: it isn’t text, or it’s too long."
+  }
+}
